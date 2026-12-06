@@ -1,0 +1,448 @@
+:root {
+  --bg-page: #f1f5f9;
+  --bg-sheet: #ffffff;
+  --bg-nav: #0f172a;
+  --primary: #0f172a;
+  --accent: #2563eb;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+  --tag-bg: #eff6ff;
+  --tag-text: #1d4ed8;
+  --row-alt: #f8fafc;
+}
+
+/* Dark Theme Variables */
+body.dark-mode {
+  --bg-page: #090d16;
+  --bg-sheet: #111827;
+  --bg-nav: #030712;
+  --primary: #f8fafc;
+  --accent: #60a5fa;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #1f2937;
+  --tag-bg: #1e293b;
+  --tag-text: #93c5fd;
+  --row-alt: #161f30;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.55;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: var(--bg-nav);
+  color: #ffffff;
+  padding: 0.85rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.nav-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.brand span {
+  color: #60a5fa;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+  border-bottom-color: #60a5fa;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: 5px;
+  padding: 0.42rem 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+}
+
+.btn-outline:hover {
+  background: #1e293b;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.mini-btn {
+  padding: 0.12rem 0.45rem;
+  font-size: 0.72rem;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border: 1px solid var(--border);
+  margin-left: 0.35rem;
+}
+
+/* Main Document Sheet */
+.sheet {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: var(--bg-sheet);
+  padding: 2.75rem 3rem;
+  border-top: 6px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.doc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1.5px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.doc-header h1 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin-top: 0.25rem;
+}
+
+.contact-list {
+  list-style: none;
+  text-align: right;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.contact-list li {
+  margin-bottom: 0.25rem;
+}
+
+.contact-list a,
+.biodata-table a {
+  color: var(--accent);
+  text-decoration: none;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 1.75rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section h2 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.95rem;
+}
+
+.summary-text {
+  font-size: 0.92rem;
+}
+
+/* Two-Column Resume Grid */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 2.25rem;
+}
+
+.entry {
+  margin-bottom: 1.25rem;
+}
+
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.4rem;
+}
+
+.entry h3 {
+  font-size: 0.97rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.org {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.meta,
+.detail {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.entry ul {
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+}
+
+.entry li {
+  margin-bottom: 0.35rem;
+}
+
+/* Interactive Filter & Skills */
+.filter-bar {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.filter-btn {
+  padding: 0.25rem 0.55rem;
+  font-size: 0.74rem;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
+}
+
+/* Certifications */
+.cert-list {
+  list-style: none;
+}
+
+.cert-list li {
+  margin-bottom: 0.65rem;
+  font-size: 0.85rem;
+}
+
+.cert-list strong {
+  display: block;
+  color: var(--primary);
+}
+
+.cert-list span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Bio-Data Specific Styles */
+.photo-box {
+  width: 95px;
+  height: 115px;
+  border: 1.5px dashed var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border-radius: 4px;
+}
+
+.biodata-table,
+.academic-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.biodata-table th,
+.biodata-table td,
+.academic-table th,
+.academic-table td {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.biodata-table th {
+  width: 32%;
+  background-color: var(--row-alt);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.academic-table thead th {
+  background-color: var(--row-alt);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.sign-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 2rem;
+  font-size: 0.88rem;
+}
+
+.signature {
+  text-align: right;
+}
+
+.sig-line {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
+  color: var(--primary);
+  border-bottom: 1px solid var(--text-muted);
+  padding-bottom: 0.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  padding: 1rem 0 2rem;
+}
+
+/* Responsive Breakpoint */
+@media (max-width: 720px) {
+  .nav-inner,
+  .doc-header,
+  .entry-head,
+  .sign-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-list {
+    text-align: left;
+  }
+
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sheet {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+  }
+}
+
+/* Print Rules */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .sheet {
+    box-shadow: none;
+    margin: 0;
+    padding: 1rem;
+    max-width: 100%;
+  }
+}

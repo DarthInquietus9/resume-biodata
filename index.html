@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishanth Reddy — Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- Shared Navigation Bar -->
+  <nav class="navbar no-print">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">NR<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn-outline" title="Toggle Dark/Light Mode">Dark Mode</button>
+        <button id="print-btn" class="btn-primary">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="sheet">
+    <header class="doc-header">
+      <div>
+        <h1>Nishanth Reddy</h1>
+        <p class="subtitle">Computer Science Researcher &amp; Systems Builder</p>
+      </div>
+      <ul class="contact-list">
+        <li>Bengaluru, Karnataka, India</li>
+        <li>
+          <a href="mailto:nishanthkumarreddy39@gmail.com" id="email-link">nishanthkumarreddy39@gmail.com</a>
+          <button id="copy-email" class="mini-btn no-print" title="Copy Email">Copy</button>
+        </li>
+        <li><a href="https://github.com/DarthInquietus9" target="_blank" rel="noopener">github.com/DarthInquietus9</a></li>
+      </ul>
+    </header>
+
+    <section class="section">
+      <h2>Professional Summary</h2>
+      <p class="summary-text">
+        Dedicated theoretical researcher, systems enthusiast, and full-stack builder driven by the intersection of mathematical rigor and practical software engineering. Experienced in translating abstract algorithmic models into high-performance C++ and LibTorch implementations while architecting resilient web applications across the MERN stack.
+      </p>
+    </section>
+
+    <div class="grid-layout">
+      <!-- Left Main Column -->
+      <div class="main-col">
+        <section class="section">
+          <h2>Experience</h2>
+
+          <article class="entry">
+            <div class="entry-head">
+              <div>
+                <h3>Undergraduate Research Intern — Applied ML &amp; Systems</h3>
+                <p class="org">Center for Computational Intelligence, Bengaluru</p>
+              </div>
+              <span class="date">Jun 2025 – Present</span>
+            </div>
+            <ul>
+              <li>Implemented custom tensor operations and low-latency inference pipelines in C++ using <strong>LibTorch</strong>, reducing model evaluation overhead by 28%.</li>
+              <li>Conducted comparative theoretical analyses on gradient stability across non-convex optimization landscapes.</li>
+              <li>Built a Python telemetry dashboard to visualize training convergence and memory bottlenecks in real time.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <div>
+                <h3>Full-Stack Software Engineering Intern</h3>
+                <p class="org">NexusGrid Technologies</p>
+              </div>
+              <span class="date">Dec 2024 – Apr 2025</span>
+            </div>
+            <ul>
+              <li>Architected RESTful APIs and real-time event pipelines using the <strong>MERN Stack</strong> (MongoDB, Express, React, Node.js).</li>
+              <li>Refactored legacy Java services and optimized indexing, cutting average API response latency from 340ms to 115ms.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2>Projects &amp; Hackathons</h2>
+
+          <article class="entry">
+            <div class="entry-head">
+              <div>
+                <h3>NeuroGraph — C++ &amp; LibTorch Inference Engine</h3>
+                <p class="org">National Systems Hackathon (Top 5 Finalist)</p>
+              </div>
+              <span class="date">2025</span>
+            </div>
+            <ul>
+              <li>Engineered a lightweight neural network execution runtime in modern C++20 and LibTorch for edge hardware.</li>
+              <li>Designed a custom memory arena allocator to minimize heap fragmentation during continuous inference.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <div>
+                <h3>AlgoPulse — Distributed Code Execution &amp; Visualizer</h3>
+                <p class="org">Smart Campus HackFest (1st Runner-Up)</p>
+              </div>
+              <span class="date">2024</span>
+            </div>
+            <ul>
+              <li>Built a collaborative browser-based algorithm sandbox using React, Node.js, and Python workers.</li>
+              <li>Implemented sandboxed container execution with strict CPU and memory limits.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+
+      <!-- Right Sidebar Column -->
+      <aside class="side-col">
+        <section class="section">
+          <h2>Education</h2>
+          <article class="entry">
+            <h3>B.E. in Computer Science &amp; Engineering</h3>
+            <p class="org">East Point College of Engineering and Technology</p>
+            <p class="meta">Bengaluru, India • Expected 2028</p>
+            <p class="detail">Coursework: Algorithms, Operating Systems, Theory of Computation, Linear Algebra, Machine Learning.</p>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2>Technical Skills</h2>
+          <!-- Interactive jQuery Filter Bar -->
+          <div class="filter-bar no-print">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="systems">Systems/ML</button>
+            <button class="filter-btn" data-filter="web">Web/Core</button>
+          </div>
+
+          <div class="tags" id="skills-container">
+            <span class="tag" data-cat="systems">C++ (17/20)</span>
+            <span class="tag" data-cat="systems">LibTorch</span>
+            <span class="tag" data-cat="systems">Python</span>
+            <span class="tag" data-cat="web">Java</span>
+            <span class="tag" data-cat="web">MongoDB</span>
+            <span class="tag" data-cat="web">Express.js</span>
+            <span class="tag" data-cat="web">React.js</span>
+            <span class="tag" data-cat="web">Node.js</span>
+            <span class="tag" data-cat="systems">Theoretical CS</span>
+            <span class="tag" data-cat="web">Git &amp; Linux</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Certifications</h2>
+          <ul class="cert-list">
+            <li><strong>Machine Learning Specialization</strong><span>Coursera</span></li>
+            <li><strong>Algorithms &amp; Data Structures</strong><span>Coursera</span></li>
+            <li><strong>Full-Stack MERN Development</strong><span>Infosys Springboard</span></li>
+            <li><strong>Programming in Java &amp; Python</strong><span>Infosys Springboard</span></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer no-print">
+    <p>&copy; <span id="year"></span> Nishanth Reddy. Built with HTML5, CSS3 &amp; jQuery.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishanth Reddy — Bio-Data</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- Shared Navigation Bar -->
+  <nav class="navbar no-print">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">NR<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Resume</a></li>
+        <li><a href="biodata.html" class="active">Bio-Data</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn-outline">Dark Mode</button>
+        <button id="print-btn" class="btn-primary">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="sheet">
+    <header class="doc-header">
+      <div>
+        <h1>Curriculum Bio-Data</h1>
+        <p class="subtitle">Personal &amp; Academic Dossier</p>
+      </div>
+      <div class="photo-box" aria-label="Passport Photo Placeholder">
+        <span>PHOTO</span>
+      </div>
+    </header>
+
+    <!-- Personal Details Table -->
+    <section class="section">
+      <h2>Personal Information</h2>
+      <table class="biodata-table">
+        <tbody>
+          <tr>
+            <th>Full Name</th>
+            <td>Nishanth Reddy</td>
+          </tr>
+          <tr>
+            <th>Father's Name</th>
+            <td>[Chandra Sekhar Reddy Nagireddy]</td>
+          </tr>
+          <tr>
+            <th>Date of Birth</th>
+            <td>[9 September 2006]</td>
+          </tr>
+          <tr>
+            <th>Gender</th>
+            <td>Male</td>
+          </tr>
+          <tr>
+            <th>Nationality</th>
+            <td>Indian</td>
+          </tr>
+          <tr>
+            <th>Languages Known</th>
+            <td>English, Kannada, Telugu, Hindi</td>
+          </tr>
+          <tr>
+            <th>Permanent Address</th>
+            <td>Bengaluru, Karnataka, India</td>
+          </tr>
+          <tr>
+            <th>Email Address</th>
+            <td><a href="mailto:nishanthkumarreddy39@gmail.com">nishanthkumarreddy39@gmail.com</a></td>
+          </tr>
+          <tr>
+            <th>GitHub Profile</th>
+            <td><a href="https://github.com/DarthInquietus9" target="_blank" rel="noopener">https://github.com/DarthInquietus9</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Academic Qualifications Table -->
+    <section class="section">
+      <h2>Educational Qualifications</h2>
+      <div class="table-responsive">
+        <table class="academic-table">
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution / Board</th>
+              <th>Year</th>
+              <th>Aggregate / CGPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.E. in Computer Science &amp; Engineering</td>
+              <td>East Point College of Engineering and Technology, Bengaluru (VTU)</td>
+              <td>2024 – 2028</td>
+              <td>6.8 CGPA (Pursuing)</td>
+            </tr>
+            <tr>
+              <td>Class XII (PUC)</td>
+              <td>[State]</td>
+              <td>2024</td>
+              <td>93.6%</td>
+            </tr>
+            <tr>
+              <td>Class X (Secondary School)</td>
+              <td>[ICSE]</td>
+              <td>2022</td>
+              <td>86.0%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Areas of Interest & Hobbies -->
+    <section class="section">
+      <h2>Research Interests &amp; Extracurriculars</h2>
+      <table class="biodata-table">
+        <tbody>
+          <tr>
+            <th>Core Domains</th>
+            <td>Theoretical Computer Science, Deep Learning Systems (LibTorch/C++), Full-Stack Web Architecture (MERN)</td>
+          </tr>
+          <tr>
+            <th>Certifications</th>
+            <td>Coursera (Machine Learning, Algorithms), Infosys Springboard (MERN Stack, Java, Python)</td>
+          </tr>
+          <tr>
+            <th>Achievements</th>
+            <td>National Systems Hackathon Finalist, Smart Campus HackFest 1st Runner-Up</td>
+          </tr>
+          <tr>
+            <th>Hobbies</th>
+            <td>Competitive Programming, Open-Source Contribution, Technical Reading</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Formal Declaration -->
+    <section class="section declaration">
+      <h2>Declaration</h2>
+      <p>
+        I hereby declare that all the information furnished above is true, complete, and correct to the best of my knowledge and belief.
+      </p>
+      <div class="sign-row">
+        <div>
+          <p><strong>Place:</strong> Bengaluru</p>
+          <p><strong>Date:</strong> <span id="current-date"></span></p>
+        </div>
+        <div class="signature">
+          <p class="sig-line">Nishanth Reddy</p>
+          <span>(Signature)</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer no-print">
+    <p>&copy; <span id="year"></span> Nishanth Reddy. Built with HTML5, CSS3 &amp; jQuery.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
